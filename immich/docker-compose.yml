@@ -5,7 +5,7 @@ services:
     container_name: immich_server
     image: ghcr.io/immich-app/immich-server:v3
     volumes:
-      - /home/marsilbenavides/immich/library:/data
+      - /srv/dev-disk-by-uuid-65585b46-701b-402c-a49b-84b962ce584b/Multimedia/Photos:/data
       - /etc/localtime:/etc/localtime:ro
     environment:
       TZ: America/Monterrey
