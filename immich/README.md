@@ -15,7 +15,7 @@ Follow these steps to get the project running:
 Before starting the containers, you need to create the local directories used for data storage and the database. Run the following command in the project root:
 
 ```bash
-mkdir -p library postgres
+mkdir -p /home/marsilbenavides/immich/library /home/marsilbenavides/immich/postgres
 ```
 
 ### 2. Launch the Project
