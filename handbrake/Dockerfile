@@ -99,18 +99,7 @@ RUN ./configure \
   --disable-amfdec \
   --disable-libdovi && \
   echo "--- Configuration Summary ---" && \
-  ./configure \
-  --force \
-  --launch-jobs=$(nproc) \
-  --enable-gtk \
-  --enable-x265 \
-  --disable-nvenc \
-  --disable-nvdec \
-  --disable-qsv \
-  --disable-amfdec \
-  --disable-libdovi && \
-  echo "--- Starting Build ---" && \
-  ./configure --launch
+  make -j$(nproc)
 
 # Default command to keep the container running for interactive use
 CMD ["/bin/bash"]
