@@ -97,9 +97,8 @@ RUN ./configure \
   --disable-nvdec \
   --disable-qsv \
   --disable-amfdec \
-  --disable-libdovi && \
-  echo "--- Configuration Summary ---" && \
-  make -j$(nproc)
+  --disable-libdovi \
+  --launch
 
 # Default command to keep the container running for interactive use
 CMD ["/bin/bash"]
